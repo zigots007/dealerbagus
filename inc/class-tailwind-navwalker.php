@@ -81,7 +81,7 @@ if ( ! class_exists( 'Tailwind_Navwalker' ) ) {
 
 			// Add toggle button for mobile if it has submenu.
 			if ( $has_children ) {
-				$output .= '<button class="submenu-toggle ml-2 inline-block xs:hidden" aria-label="Toggle submenu">
+				$output .= '<button class="submenu-toggle ml-2 hidden" aria-label="Toggle submenu">
 					<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/>
 					</svg>

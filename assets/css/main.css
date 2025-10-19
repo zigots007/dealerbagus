@@ -891,7 +891,7 @@ video {
   width: 100%;
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-  padding-left: 0.75rem;
+  padding-left: 1.5rem;
 }
 @media (min-width: 640px) {
 
@@ -1007,9 +1007,6 @@ video {
     align-items: center;
     --tw-bg-opacity: 1;
     background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-    --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
-    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
     /* Hide menu items in mobile by default */
     /* Make dropdown visible on click (not hover) in mobile */
     /* Hide the menu on mobile initially */
@@ -1213,6 +1210,10 @@ video {
     gap: 1rem;
   }
 
+  .sm\:border-0 {
+    border-width: 0px;
+  }
+
   .sm\:border-l {
     border-left-width: 1px;
   }
@@ -1224,6 +1225,11 @@ video {
   .sm\:border-r-\[\#e5e5e5\] {
     --tw-border-opacity: 1;
     border-right-color: rgb(229 229 229 / var(--tw-border-opacity));
+  }
+
+  .sm\:border-l-\[\#e5e5e5\] {
+    --tw-border-opacity: 1;
+    border-left-color: rgb(229 229 229 / var(--tw-border-opacity));
   }
 
   .sm\:p-0 {

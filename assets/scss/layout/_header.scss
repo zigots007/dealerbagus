@@ -33,7 +33,7 @@
 
         /* Dropdown Submenu (hidden by default) */
         .dropdown {
-            @apply relative sm:absolute left-0 block sm:hidden bg-white sm:bg-dark sm:shadow-lg w-full sm:w-48 pl-3 sm:pl-0;
+            @apply relative sm:absolute left-0 block sm:hidden bg-white sm:bg-dark sm:shadow-lg w-full sm:w-48 pl-6 sm:pl-0;
             top: 100%;
             .menu-item {
                 @apply text-sm text-dark sm:text-white hover:bg-primary block;
@@ -73,7 +73,7 @@
 /* Mobile and Small Devices */
 @media (max-width: 480px) {
     .menu {
-        @apply flex flex-col items-center bg-white shadow-md;
+        @apply flex flex-col items-center bg-white;
 
         /* Hide menu items in mobile by default */
         .menu-item {

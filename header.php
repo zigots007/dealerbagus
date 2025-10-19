@@ -52,7 +52,7 @@
 							</a>
 						<?php endif; ?>
 					</div>
-					<div class="flex items-center justify-evenly sm:justify-start gap-1 xs:gap-4 flex-row sm:border-r sm:border-r-[#e5e5e5] p-1 xs:p-4 py-0 sm:py-4">
+					<div class="flex items-center justify-evenly sm:justify-start gap-1 xs:gap-4 flex-row sm:border-l sm:border-l-[#e5e5e5] p-1 xs:p-4 py-0 sm:py-4">
 						<?php
 
 						if ( $facebook ) :
@@ -85,7 +85,7 @@
 		</div>
 		<!-- Desktop and Mobile Menu Container -->
 		<div class="container mx-auto">
-			<div class="grid grid-cols-2 grid-rows-1 xs:grid-cols-12 gap-4 items-center justify-between py-4 sm:py-8 border border-b border-b-[#e5e5e5]">
+			<div class="grid grid-cols-2 grid-rows-1 xs:grid-cols-12 gap-4 items-center justify-between py-4 sm:py-8 border border-b border-b-[#e5e5e5] sm:border-0">
 				
 				<!-- Desktop Left Logo -->
 				<div class="col-span-2 hidden xs:block">
