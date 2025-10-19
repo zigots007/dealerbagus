@@ -1,0 +1,122 @@
+.custom-class {
+    @apply text-primary bg-secondary flex;
+}
+
+.item-top-header {
+    @apply text-black cursor-pointer flex items-center gap-1;
+}
+.no-left-border {
+    border-left: 0;
+}
+
+/* Base Styles for the Menu */
+.menu {
+    @apply relative;
+
+    .menu-item {
+        @apply inline-block relative;
+
+        /* Links in the menu */
+        a {
+            @apply block px-11 py-3 text-lg font-medium text-white hover:text-white hover:bg-primary;
+        }
+
+        /* Show dropdown on hover (desktop and up) */
+        &:hover .dropdown {
+            @apply block;
+        }
+
+        /* Prevent default link behavior if the item has a submenu */
+        &.has-submenu > a {
+            @apply cursor-pointer;
+        }
+
+        /* Dropdown Submenu (hidden by default) */
+        .dropdown {
+            @apply relative sm:absolute left-0 block sm:hidden bg-white sm:bg-dark sm:shadow-lg w-full sm:w-48 pl-3 sm:pl-0;
+            top: 100%;
+            .menu-item {
+                @apply text-sm text-dark sm:text-white hover:bg-primary block;
+                a {
+                    @apply p-2 sm:px-4 sm:pb-4 sm:pt-2;
+                }
+            }
+            .dropdown {
+                @apply relative sm:absolute sm:left-full top-0 block sm:hidden bg-white sm:bg-dark sm:shadow-lg w-full sm:w-48 pl-6 sm:pl-0;
+                .menu-item {
+                    @apply text-sm text-dark sm:text-white hover:bg-primary block;
+                    a {
+                        @apply px-4 pb-4 pt-2;
+                    }
+                }
+            }
+
+            .menu-item:hover > .dropdown {
+                @apply block;
+            }
+        }
+    }
+}
+
+/* Optional: Style for the active menu item */
+.menu-item.active a {
+    @apply bg-primary font-semibold;
+}
+
+/* Additional Styles for Dropdown */
+
+
+.menu-item:hover > .dropdown > .dropdown-item:hover {
+    @apply bg-primary text-white;
+}
+
+/* Mobile and Small Devices */
+@media (max-width: 480px) {
+    .menu {
+        @apply flex flex-col items-center bg-white shadow-md;
+
+        /* Hide menu items in mobile by default */
+        .menu-item {
+            @apply block w-full text-left text-gray-800;
+            a {
+                @apply text-gray-800;
+            }
+            &.active a {
+                @apply bg-primary font-semibold text-white;
+            }
+        }
+
+        /* Make dropdown visible on click (not hover) in mobile */
+        .dropdown {
+            @apply absolute left-0 hidden bg-white sm:shadow-lg w-full;
+            top: 100%;
+        }
+
+        .menu-item.open > a {
+            @apply text-gray-800;
+        }
+        
+        .menu-item.open > .dropdown {
+            @apply block relative w-full bg-white;
+        }
+
+        /* Hide the menu on mobile initially */
+        .menu-item > a {
+            @apply w-full px-4 py-2 text-lg text-gray-800 hover:bg-primary hover:text-white;
+        }
+
+        /* Style for the dropdown items in mobile */
+        .dropdown-item {
+            @apply text-sm text-gray-700 hover:bg-primary hover:text-white p-0;
+            a {
+                @apply px-4 py-2;
+            }
+        }
+
+        /* Mobile Menu Trigger Button */
+        .menu-item > .menu-trigger {
+            @apply w-full text-center bg-gray-800 text-white py-2;
+            cursor: pointer;
+        }
+    }
+}
